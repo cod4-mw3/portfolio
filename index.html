@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hashim Mughal | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <span class="nav-logo">Hashim Mughal</span>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="dark-mode-btn">🌙</button>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Software Engineering Student &middot; NUST Islamabad &middot; Class of 2028</p>
+          <h2 class="hero-name">Muhammad Hashim Mughal</h2>
+          <p class="hero-subtitle">Full-Stack Developer &middot; ML Enthusiast &middot; Builder of Real Products</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">View My Work</a>
+            <a href="mailto:mmughal.bese24seecs@seecs.edu.pk" class="btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <img src="https://placehold.co/220x220/6366f1/ffffff?text=HM" alt="Muhammad Hashim Mughal profile photo">
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-bio">
+          I am a first-year Software Engineering student at NUST with hands-on experience across full-stack web development, machine learning, computer vision, and embedded systems. I currently intern at Zaytrics as an AI Intern and contribute to LLM Data Leakage Prevention research at ONT Lab, NUST. I believe the best way to learn is to ship — from live examination platforms to a custom C++ search engine, I build real things.
+        </p>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Active Internships</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label">ML Certificates</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">2028</span>
+            <span class="stat-label">Graduating</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+          <div class="skill-card">
+            <span class="skill-icon">⚛️</span>
+            <h3>Frontend</h3>
+            <p>React.js · Next.js · HTML · CSS · JavaScript</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon">🔧</span>
+            <h3>Backend</h3>
+            <p>Node.js · Express.js · Nest.js · REST APIs</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon">🗄️</span>
+            <h3>Databases</h3>
+            <p>MongoDB · MySQL · SQL · Relational Modeling</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon">🤖</span>
+            <h3>Machine Learning</h3>
+            <p>Scikit-learn · Pandas · NumPy · Matplotlib · YOLO · OpenCV</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon">⚙️</span>
+            <h3>Systems &amp; Embedded</h3>
+            <p>C++ · SFML · Proteus · Circuit Simulation · OOP</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-icon">🛠️</span>
+            <h3>Tools &amp; Workflow</h3>
+            <p>Git · GitHub · VS Code · Vercel · Agile</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-container">
+          <div class="project-card featured">
+            <span class="project-badge">Live &middot; Under Development</span>
+            <h3>ExamsCave.com</h3>
+            <p>Online examination platform where users take quizzes, track history and results, and practice across subjects and difficulty levels.</p>
+            <div class="tech-stack">
+              <span>Next.js</span><span>Nest.js</span><span>MySQL</span>
+            </div>
+            <a href="https://examscave.com" target="_blank" class="project-link">examscave.com →</a>
+          </div>
+          <div class="project-card featured">
+            <span class="project-badge">Live &middot; Under Development</span>
+            <h3>AiCon26.pk</h3>
+            <p>AI conference platform for a NUST hackathon organized by three societies. Handles signups, registration, and event management.</p>
+            <div class="tech-stack">
+              <span>Next.js</span><span>MongoDB</span>
+            </div>
+            <a href="https://aicon26.pk" target="_blank" class="project-link">aicon26.pk →</a>
+          </div>
+          <div class="project-card">
+            <h3>Custom Search Engine</h3>
+            <p>C++ backend with lexicon, forward/inverted index, and barrels. Supports single and multi-word queries, semantic search, real-time autocomplete, and ranked retrieval. React.js frontend.</p>
+            <div class="tech-stack">
+              <span>C++</span><span>React.js</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>License Plate Reader</h3>
+            <p>Automated detection and recognition system using YOLO for real-time object detection with an OCR pipeline and OpenCV for frame-level character extraction.</p>
+            <div class="tech-stack">
+              <span>YOLO</span><span>OpenCV</span><span>OCR</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Restaurant Management System</h3>
+            <p>Full-stack solution covering menu management, order tracking, and billing workflows with a React frontend and Express.js REST API backed by MySQL.</p>
+            <div class="tech-stack">
+              <span>React</span><span>Express.js</span><span>MySQL</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Student Score Predictor</h3>
+            <p>ML model predicting student academic performance from multiple input features using regression algorithms, with Pandas for preprocessing and Matplotlib for visualisation.</p>
+            <div class="tech-stack">
+              <span>Scikit-learn</span><span>Pandas</span><span>Matplotlib</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Tetris (C++ / SFML)</h3>
+            <p>Classic Tetris implementation with falling piece control, row completion, and score tracking. Applies object-oriented design for game loop and collision logic.</p>
+            <div class="tech-stack">
+              <span>C++</span><span>SFML</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Digital Clock with Alarm</h3>
+            <p>Embedded system digital clock with configurable alarm functionality. Implemented in hardware and simulated in Proteus with LCD display and buzzer alert system.</p>
+            <div class="tech-stack">
+              <span>Proteus</span><span>LCD</span><span>Embedded C</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="joke-section">
+        <h2 class="section-title">Need a Break?</h2>
+        <div class="joke-box">
+          <p id="joke-setup">Hit the button for a developer joke.</p>
+          <p id="joke-punchline"></p>
+          <button id="fetch-btn">Get a Joke 😄</button>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="footer-inner">
+        <p class="footer-name">Muhammad Hashim Mughal</p>
+        <div class="footer-links">
+          <a href="mailto:mmughal.bese24seecs@seecs.edu.pk">mmughal.bese24seecs@seecs.edu.pk</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Muhammad Hashim Mughal &middot; H12, Islamabad &middot; +92 327 9189620</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
